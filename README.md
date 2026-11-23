@@ -51,7 +51,15 @@ Both variants share the same GNSS core and form factor:
 2. Open the corresponding repository and follow its `README.md`.
 3. If you want to design a custom derivative, read the `DESIGN.md` file of the variant.
 
+## License
 
-## Licensing
+The G5Fly hardware design files (schematics, PCB layouts, production files) and documentation are released under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). See the [LICENSE](LICENSE) file for the full text.
 
-This project is released under the Creative Commons Attribution-ShareAlike 4.0 license and follows the Open Source Hardware definition.
+You are free to share and adapt this design, including for commercial purposes, as long as you:
+- **give appropriate credit** to Septentrio and the original authors,
+- **indicate if changes were made**,
+- **distribute your derivatives under the same license**.
+
+G5Fly is open-source hardware and follows the [Open Source Hardware Definition](https://www.oshwa.org/definition/).
+
+<img src="https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg"> <img src="https://img.shields.io/badge/Open%20Source-Hardware-blue.svg">
