@@ -53,16 +53,16 @@ Both variants share the same Septentrio mosaic-G5 GNSS core and the same board f
 |---|---|---|
 | **Made for** | FPV drones and ArduPilot vehicles | NXP mobile robotics and FPV drones |
 | **Microcontroller** | STM32G473 | NXP MCXA154 |
-| **Software** | ArduPilot AP_Periph (configuration provided) | [Zephyr](https://www.zephyrproject.org/) (your own application) |
-| **DroneCAN node** | Ready to use with ArduPilot | Hardware ready, needs your own firmware |
-| **NXP MR-MCXN-T1 hub** | Compatible (DF40 connector) | Compatible, with a Zephyr test application for the hub |
+| **Software** | ArduPilot AP_Periph (configuration provided) | [Zephyr](https://www.zephyrproject.org/) applications provided (DroneCAN GPS and compass, MR-MCXN-T1 hub), easy to extend |
+| **DroneCAN node** | Ready to use with ArduPilot | GPS and compass, Zephyr firmware provided |
+| **NXP MR-MCXN-T1 hub** | Compatible (DF40 connector) | Compatible, with a Zephyr application for the hub (NMEA, PPS, Event A) |
 | **Magnetometer** | LIS2MDL | BMM350 |
-| **Hardware status** | v1 validated | v1 prototype, validation in progress |
+| **Hardware status** | v1 validated | v1 validated |
 
 ### Which one should I choose?
 
-- Choose **G5Fly STM** if you fly ArduPilot and want a ready-to-use DroneCAN GNSS node: flash AP_Periph, wire it to your flight controller and fly.
-- Choose **G5Fly NXP** if you build on the NXP MR-MCXN-T1 hub or want to develop your own firmware with Zephyr and the NXP MCX ecosystem.
+- Choose **G5Fly STM** if you fly ArduPilot and want a full-featured DroneCAN GNSS node: flash AP_Periph, wire it to your flight controller and fly.
+- Choose **G5Fly NXP** if you build on the NXP MR-MCXN-T1 hub, or want a simple open Zephyr firmware (DroneCAN GPS and compass) that you can read and extend in the NXP MCX ecosystem.
 
 ## Common features
 
@@ -96,7 +96,7 @@ Both variants share the same GNSS core and form factor:
 | Repository | Content |
 |---|---|
 | [G5Fly-STM](https://github.com/septentrio-gnss/G5Fly-STM) | KiCad project, production files, AP_Periph configuration and documentation of the STM32 variant |
-| [G5Fly-NXP](https://github.com/septentrio-gnss/G5Fly-NXP) | KiCad project, production files, MR-MCXN-T1 test application and documentation of the NXP variant |
+| [G5Fly-NXP](https://github.com/septentrio-gnss/G5Fly-NXP) | KiCad project, production files, Zephyr firmware (DroneCAN GPS and compass, MR-MCXN-T1 hub application) and documentation of the NXP variant |
 
 Each variant repository is self-contained: it holds everything needed to build, use or modify that board.
 
@@ -110,5 +110,7 @@ You are free to share and adapt this design, including for commercial purposes, 
 - **distribute your derivatives under the same license**.
 
 G5Fly is open-source hardware and follows the [Open Source Hardware Definition](https://www.oshwa.org/definition/).
+
+The firmware in the variant repositories has its own license: Apache License 2.0 for the G5Fly NXP Zephyr applications. See the LICENSE files of each repository.
 
 <p align="right"><a href="#g5fly">Back to top ↑</a></p>
