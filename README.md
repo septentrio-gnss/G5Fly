@@ -1,4 +1,5 @@
-﻿<div align="center">
+<a name="readme-top"></a>
+<div align="center">
 
 <img src="Resources/marketing-flyer.jpg" alt="G5Fly: precise GNSS boards for drones and robotics, stackable on the NXP MR-MCXN-T1 hub or any 30.5 x 30.5 mm flight controller, in two variants (STM and NXP)" width="100%">
 
@@ -101,4 +102,4 @@ G5Fly is open-source hardware and follows the [Open Source Hardware Definition](
 
 The firmware in the variant repositories has its own license: Apache License 2.0 for the G5Fly NXP Zephyr applications. See the LICENSE files of each repository.
 
-<p align="right"><a href="#g5fly">Back to top ↑</a></p>
+<p align="right"><a href="#readme-top">Back to top ↑</a></p>
