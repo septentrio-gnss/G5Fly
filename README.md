@@ -1,8 +1,6 @@
 ﻿<div align="center">
 
-<img src="Resources/Logo_G5Fly_line.png" alt="G5Fly logo" width="60%">
-
-# G5Fly
+<img src="Resources/marketing-flyer.jpg" alt="G5Fly: precise GNSS boards for drones and robotics, stackable on the NXP MR-MCXN-T1 hub or any 30.5 x 30.5 mm flight controller, in two variants (STM and NXP)" width="100%">
 
 **Open-source Septentrio GNSS boards for drones and robotics.**
 
@@ -13,12 +11,6 @@
 ![MR-MCXN-T1](https://img.shields.io/badge/NXP-MR--MCXN--T1%20compatible-0066A1.svg)
 ![KiCad](https://img.shields.io/badge/Made%20with-KiCad-314CB0.svg)
 
-[Choose your variant](#choose-your-variant) •
-[G5Fly STM](https://github.com/septentrio-gnss/G5Fly-STM) •
-[G5Fly NXP](https://github.com/septentrio-gnss/G5Fly-NXP) •
-[Common features](#common-features) •
-[License](#license)
-
 </div>
 
 G5Fly is a family of compact GNSS boards built around the Septentrio mosaic-G5 receiver, for FPV drones, UAVs and mobile robots. It comes in two variants with different microcontrollers. Each variant has its own repository with the complete hardware design files, production files, firmware resources and documentation.
@@ -28,11 +20,7 @@ Contributors: <a href="https://github.com/amelaille">Amélie Hidalgo Peryllous</
 Maintainer: Septentrio GNSS GitHub user <githubuser@septentrio.com><br>
 License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0</a> and <a href="https://www.oshwa.org/definition/">Open Source Hardware</a><br>
 
-<p align="center">
-  <img src="Resources/flyer_g5fly.jpg" alt="G5Fly GNSS boards" width="100%">
-</p>
-
-<details>
+<details open>
 <summary><strong>Table of contents</strong></summary>
 
 - [Choose your variant](#choose-your-variant)
