@@ -24,15 +24,57 @@ License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Comm
 <details open>
 <summary><strong>Table of contents</strong></summary>
 
+- [About the project](#about-the-project)
+  - [What is G5Fly?](#what-is-g5fly)
+  - [What is a mosaic-G5 module?](#what-is-a-mosaic-g5-module)
+  - [Who is Septentrio?](#who-is-septentrio)
+  - [Who is NXP?](#who-is-nxp)
+  - [Who is STMicroelectronics?](#who-is-stmicroelectronics)
 - [Choose your variant](#choose-your-variant)
   - [Which one should I choose?](#which-one-should-i-choose)
 - [Common features](#common-features)
 - [Two ways to use G5Fly](#two-ways-to-use-g5fly)
 - [Getting started](#getting-started)
-- [Repositories](#repositories)
+- [Deliverables](#deliverables)
 - [License](#license)
 
 </details>
+
+## About the project
+
+### What is G5Fly?
+
+G5Fly is a family of open-source GNSS boards that brings Septentrio's high-precision positioning to drones and mobile robots. Each board combines a Septentrio mosaic-G5 receiver with a microcontroller on a compact board that fits a standard 30.5 x 30.5 mm FPV stack and stacks on the NXP MR-MCXN-T1 hub. The goal is to make it easy to prototype with the mosaic-G5 and to integrate it into the drone and robotics ecosystems.
+
+### What is a mosaic-G5 module?
+
+The [mosaic-G5](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules) is a compact GNSS receiver module from Septentrio, engineered for high reliability and precise positioning. It tracks all major GNSS constellations (GPS, Galileo, GLONASS, BeiDou) on multiple frequency bands, providing accurate positions while keeping power consumption low.
+
+Several versions of the mosaic-G5 exist for different applications. The G5Fly prototypes are built with a mosaic-G5 P6.
+
+| Features | [mosaic-G5 P1](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-g5-p1) | [mosaic-G5 P3](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-G5-P3) | [mosaic-G5 P3H](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-G5-P3H) | [mosaic-G5 P6](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-G5-P6) | [mosaic-G5 P8](https://www.septentrio.com/en/products/gnss-receivers/gnss-receiver-modules/mosaic-g5-p8) |
+|---|---|---|---|---|---|
+| Functionality | High-precision positioning | High-precision positioning | High-precision positioning + heading | High-precision positioning + heading | High-precision positioning + heading with top resilience |
+| Use cases | Robotics (e.g. robotic mowers), GIS devices | UAV, commercial mowers, industrial robotics, survey, marine navigation | Marine navigation, machine control, autonomous vehicles, survey | Autonomous vehicles, marine navigation, machine control, survey | Defense, high-end autonomous systems, robotics, marine navigation, survey, machine control |
+| GNSS bands | Triple-band | Quad-band | Quad-band | Quad-band | Quad-band |
+| RTK support | Yes | Yes | Yes | Yes | Yes |
+| Dual antenna | No | No | Yes | Yes | Yes |
+| Heading | No | No | Yes | Yes | Yes |
+| Anti-jamming and anti-spoofing (AIM+) | Basic | Advanced | Advanced | Premium | Ultra (unique top resilience) |
+
+### Who is Septentrio?
+
+[Septentrio](https://web.septentrio.com/GH-SSN-home) designs, manufactures and sells high-precision, multi-frequency GNSS receivers for demanding applications. Its receivers are used in many industries: UAVs, robotics, automotive, marine, construction, machine control, precision agriculture, surveying, mapping and scientific research. They deliver positioning down to centimeter level and are designed to keep performing in challenging environments.
+
+Septentrio's technology combines advanced GNSS signal processing with [AIM+ (Advanced Interference Monitoring and Mitigation)](https://www.septentrio.com/en/learn-more/advanced-positioning-technology/aim-anti-jamming-protection), which protects your application against jamming (RF interference) and spoofing (malicious attacks).
+
+### Who is NXP?
+
+[NXP Semiconductors](https://www.nxp.com/) is a global semiconductor company that provides microcontrollers, processors and connectivity solutions for the automotive, industrial and IoT markets. NXP is a partner of Septentrio. Its Mobile Robotics program provides open reference designs such as the MR-MCXN-T1 hub, and its MCX microcontroller family includes the MCXA154 used on G5Fly NXP.
+
+### Who is STMicroelectronics?
+
+[STMicroelectronics](https://www.st.com/) is a global semiconductor company. Its STM32 microcontrollers are among the most widely used in drone flight controllers and peripherals, and they are natively supported by ArduPilot. G5Fly STM uses an STM32G473 to run ArduPilot AP_Periph.
 
 ## Choose your variant
 
@@ -80,14 +122,18 @@ Both variants share the same GNSS core and form factor:
 2. Open the corresponding repository and follow its `README.md`.
 3. To design a custom derivative, read the `DESIGN.md` file of the variant.
 
-## Repositories
+## Deliverables
 
-| Repository | Content |
-|---|---|
-| [G5Fly-STM](https://github.com/septentrio-gnss/G5Fly-STM) | KiCad project, production files, AP_Periph configuration and documentation of the STM32 variant |
-| [G5Fly-NXP](https://github.com/septentrio-gnss/G5Fly-NXP) | KiCad project, production files, Zephyr firmware (DroneCAN GPS and compass, MR-MCXN-T1 hub application) and documentation of the NXP variant |
+Each variant repository is self-contained: it holds everything needed to build, use or modify that board. The full list of files is in the *Deliverables* section of each repository.
 
-Each variant repository is self-contained: it holds everything needed to build, use or modify that board.
+| Deliverable | [G5Fly-STM](https://github.com/septentrio-gnss/G5Fly-STM) | [G5Fly-NXP](https://github.com/septentrio-gnss/G5Fly-NXP) |
+|---|---|---|
+| KiCad project (schematic, layout, libraries, 3D models) | Yes | Yes |
+| Schematic in PDF | Yes | Yes |
+| Production files for JLCPCB (Gerbers, BOM, CPL) | Yes | Yes |
+| Firmware | ArduPilot AP_Periph configuration | Zephyr applications (DroneCAN GPS and compass, MR-MCXN-T1 hub) |
+| Design, production and firmware guides | Yes | Yes |
+| MR-MCXN-T1 integration slides | Yes | Yes |
 
 ## License
 
